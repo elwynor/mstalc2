@@ -70,11 +70,13 @@ SHORT domes[6];                    /* current status of dome pedestals     */
 #define SET3  7
 #define SET4  8
 
+static CHAR ctlkey[]="key";   /* DFA lookup keys must be in writable memory */
+
 VOID
 iactrl(VOID)
 {
      acbb=dfaOpen("mstalc2.dat",sizeof(struct alctrl),NULL); // RH: This file now has key as zstring not string
-     if (!dfaAcqEQ(&alctrl,"key",0)) {
+     if (!dfaAcqEQ(&alctrl,ctlkey,0)) {
           setmem(&alctrl,sizeof(struct alctrl),0);
           memset(alctrl.key, 0, 4); // RH: let's set the entire key to zero first
           memcpy(alctrl.key, "key", 3); //RH:  strcpy(alctrl.key, "key");
@@ -324,7 +326,7 @@ sunrise(SHORT stage)
           }
           night=0;
           dfaSetBlk(acbb);
-          dfaAcqEQ(NULL,"key",0);
+          dfaAcqEQ(NULL,ctlkey,0);
           dfaUpdate(&alctrl);
      }
 }

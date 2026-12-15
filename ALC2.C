@@ -130,6 +130,7 @@ static GBOOL
 alch2(VOID)                   /* status routine if selected for Alchemy II */
 {
      SHORT i,j=0,len,bad=0;
+     CHAR crstg[4];
 
      alcptr=&alcarr[usrnum];
      aplptr=&alocs[alcptr->prmloc];
@@ -280,7 +281,8 @@ alch2(VOID)                   /* status routine if selected for Alchemy II */
      case 8:
           btumil(usrnum,DFTIMX);
           btupmt(usrnum,0);
-          btuxmt(usrnum,"\r");
+          strcpy(crstg,"\r");
+          btuxmt(usrnum,crstg);
           setmbk(amb);
           epaloc(STALOC,HELNEW);
           usrptr->substt=PLAYSS;
@@ -323,11 +325,13 @@ bckovr(SHORT number)                /* back over XX number of spaces            
 {
 #define MAXWID 250
      SHORT save,i;
+     CHAR bsstg[4];
 
      save=usaptr->scnwid;
      usaptr->scnwid=MAXWID;
      for (i=0 ; i < number ; i++) {
-          btuxmt(usrnum,"\b \b");
+          strcpy(bsstg,"\b \b");    /* btuxmt() may write into its argument */
+          btuxmt(usrnum,bsstg);
      }
      usaptr->scnwid=(CHAR)save;
 }
