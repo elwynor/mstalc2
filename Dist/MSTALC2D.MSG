@@ -1,5 +1,5 @@
 
-LEVEL6 {Elwynor Technologies: Alchemy II: The Hangover}
+LEVEL6 {Moonshae Telecomm: Alchemy II: The Hangover}
 
 FOULID {
 Hey you!  None of that stuff here.

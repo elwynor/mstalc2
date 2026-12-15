@@ -27,28 +27,6 @@
  * You should have received a copy of the GNU Affero General Public License  *
  * along with this program. If not, see <https://www.gnu.org/licenses/>.     *
  *                                                                           *
- * Additional Terms for Contributors:                                        *
- * 1. By contributing to this project, you agree to assign all right, title, *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies.                              *
- * 2. You grant Rick Hadsall and Elwynor Technologies a non-exclusive,       *
- *    royalty-free, worldwide license to use, reproduce, prepare derivative  *
- *    works of, publicly display, publicly perform, sublicense, and          *
- *    distribute your contributions                                          *
- * 3. You represent that you have the legal right to make your contributions *
- *    and that the contributions do not infringe any third-party rights.     *
- * 4. Rick Hadsall and Elwynor Technologies are not obligated to incorporate *
- *    any contributions into the project.                                    *
- * 5. This project is licensed under the AGPL v3, and any derivative works   *
- *    must also be licensed under the AGPL v3.                               *
- * 6. If you create an entirely new project (a fork) based on this work, it  *
- *    must also be licensed under the AGPL v3, you assign all right, title,  *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies, and you must include these   *
- *    additional terms in your project's LICENSE file(s).                    *
- *                                                                           *
- * By contributing to this project, you agree to these terms.                *
- *                                                                           *
  *****************************************************************************/
 
 // v3.1: added +1 to j on the .h file load/match routines for objs/locs as
@@ -92,10 +70,10 @@ a2dloc(VOID)
      SHORT j;
      INT north,east,south,west;
      INT obidx1,obidx2,obidx3,obidx4,obidx5,obidx6;
-     CHAR *locfil={"elwalc2l.lcs"};
+     CHAR *locfil={"mstalc2l.lcs"};
 
      usrnum=-1;
-     masymt("elwalc2l.h");
+     masymt("mstalc2l.h");
      if ((lfp=fopen(locfil,FOPRA)) == NULL) {
           catastro("ERROR OPENING \"%s\"",locfil);
      }
@@ -170,10 +148,10 @@ a2dobj(VOID)
      INT siz, i;
      SHORT j;
      INT mix1,mix2,mix3,mix4;
-     CHAR *objfil={"elwalc2o.obs"};
+     CHAR *objfil={"mstalc2o.obs"};
 
      usrnum=-1;
-     masymt("elwalc2d.h");
+     masymt("mstalc2d.h");
      if ((lfp=fopen(objfil,FOPRA)) == NULL) {
           catastro("ERROR OPENING \"%s\"",objfil);
      }

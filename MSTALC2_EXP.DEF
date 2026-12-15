@@ -1,0 +1,7 @@
+; Filename: MSTALC2_EXP.DEF
+LIBRARY MSTALC2.DLL
+; *** Visual Studio 2022 EXPORT ALIASES ONLY ***
+; Alchemy II: The Hangover - Copyright (c) 2026 Elwynor Technologies
+; Originally by Moonshae Telecomm
+EXPORTS
+	_init__mstalc2=init__mstalc2	@1

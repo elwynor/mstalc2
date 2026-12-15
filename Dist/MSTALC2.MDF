@@ -1,18 +1,19 @@
-; ELWALC2.MDF
+; MSTALC2.MDF
 
 Module Name: Alchemy II: The Hangover
 
 Developer: Elwynor Technologies
+Original Developer: Moonshae Telecomm
 
 Requires:
 Replaces:
 
 Install:
 
-Online user manual: ELWALC2.DOC
+Online user manual: MSTALC2.DOC
 
-DLLs: ELWALC2
-MSGs: ELWALC2M,ELWALC2C,ELWALC2D,ELWALC2L
+DLLs: MSTALC2
+MSGs: MSTALC2M,MSTALC2C,MSTALC2D,MSTALC2L
 
 Btrieve page size: 1024
 Btrieve files:     2

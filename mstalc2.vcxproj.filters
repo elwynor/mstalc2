@@ -15,10 +15,10 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include="ELWALC2_EXP.DEF">
+    <None Include="MSTALC2_EXP.DEF">
       <Filter>Source Files</Filter>
     </None>
-    <None Include="ELWALC2_LIB.DEF">
+    <None Include="MSTALC2_LIB.DEF">
       <Filter>Source Files</Filter>
     </None>
   </ItemGroup>
@@ -26,19 +26,19 @@
     <ClInclude Include="ALC2.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ELWALC2C.H">
+    <ClInclude Include="MSTALC2C.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ELWALC2D.H">
+    <ClInclude Include="MSTALC2D.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ELWALC2L.H">
+    <ClInclude Include="MSTALC2L.H">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="GAMUTILS.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ELWALC2M.H">
+    <ClInclude Include="MSTALC2M.H">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

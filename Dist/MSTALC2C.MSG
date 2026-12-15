@@ -1,6 +1,6 @@
 
 
-LEVEL4 {Elwynor Technologies: Alchemy II: The Hangover}
+LEVEL4 {Moonshae Telecomm: Alchemy II: The Hangover}
 
  This is the ANSI sequence that represents the attribute
  for text displayed in Alchemy II.
@@ -8,7 +8,7 @@ LEVEL4 {Elwynor Technologies: Alchemy II: The Hangover}
 ALCATR {[1;32m} S 15 ANSI attribute for ALC II text
 
 
-LEVEL6 {Elwynor Technologies: Alchemy II: The Hangover}
+LEVEL6 {Moonshae Telecomm: Alchemy II: The Hangover}
 
 YOUWIN {
 

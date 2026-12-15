@@ -1,4 +1,4 @@
-/*  Message-number definitions derived from "ELWALC2L.MSG"  */
+/*  Message-number definitions derived from "MSTALC2L.MSG"  */
 
 #define HBD000      1
 #define HLD000      2

@@ -12,7 +12,8 @@
                                            /____/
                                            
                                  version 3.12
-                     Copyright (c) 2025 Elwynor Technologies
+                          By: Moonshae Telecomm (MST)
+                     Copyright (c) 2026 Elwynor Technologies
                                            
  
  THE BACK STORY...
@@ -78,6 +79,19 @@
  other text adventure, but with a key difference -- many people can
  simultaneously be interacting, in real-time, in the same simulated universe.
 
+ UPGRADING FROM ELWALC2
+
+ This module was previously named ELWALC2. With the server shut down:
+
+ 1. Keep a copy of ELWALC2.DAT and ELWALC2U.DAT, and of any ELWALC2*.MSG
+    files you have customised.
+ 2. Unzip the new files into your server directory.
+ 3. Copy your ELWALC2.DAT over MSTALC2.DAT, and your ELWALC2U.DAT over
+    MSTALC2U.DAT, to keep your game and players.
+ 4. Copy your settings and text changes into the new MSTALC2*.MSG files.
+ 5. Remove the old ELWALC2 DLL, MDF, MSG, MCV, H, LCS, OBS, DAT and VIR files.
+
+ 
  INSTALLATION AND CONFIGURATION
  
  Simply unzip the archive to your BBS server directory, add it to your menu,
@@ -86,7 +100,7 @@
  Alchemy II: The Hangover has four MSG files and two special files that control
  the locations and object information. You can customize the world and objects
  a bit, although special rooms are programmed into the game. The level 3
- configuration is in ELWALC2M.MSG, and allows you to define a key required
+ configuration is in MSTALC2M.MSG, and allows you to define a key required
  to play the game. Most everything else is a text block!
 
  MODULE HISTORY

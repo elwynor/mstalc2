@@ -13,7 +13,8 @@
                                            /____/
                                            
                                  version 3.12
-                 Copyright (c) 2021-2025 Elwynor Technologies
+                          By: Moonshae Telecomm (MST)
+                 Copyright (c) 2021-2026 Elwynor Technologies
 </pre>
 
 ## THE BACK STORY...
@@ -87,9 +88,21 @@
  Alchemy II: The Hangover has four MSG files and two special files that control
  the locations and object information. You can customize the world and objects
  a bit, although special rooms are programmed into the game. The level 3
- configuration is in ELWALC2M.MSG, and allows you to define a key required
+ configuration is in MSTALC2M.MSG, and allows you to define a key required
  to play the game. Most everything else is a text block!
  
+## UPGRADING FROM ELWALC2
+
+ This module was previously named ELWALC2. With the server shut down:
+
+ 1. Keep a copy of ELWALC2.DAT and ELWALC2U.DAT, and of any ELWALC2*.MSG
+    files you have customised.
+ 2. Unzip the new files into your server directory.
+ 3. Copy your ELWALC2.DAT over MSTALC2.DAT, and your ELWALC2U.DAT over
+    MSTALC2U.DAT, to keep your game and players.
+ 4. Copy your settings and text changes into the new MSTALC2*.MSG files.
+ 5. Remove the old ELWALC2 DLL, MDF, MSG, MCV, H, LCS, OBS, DAT and VIR files.
+
 ## MODULE HISTORY
  
  Alchemy II: The Hangover was one of a series of 7 text-based adventure RPGs
@@ -105,8 +118,7 @@
  
 ## LICENSE
 
- This project is licensed under the AGPL v3. Additional terms apply to 
- contributions and derivative projects. Please see the LICENSE file for 
+ This project is licensed under the AGPL v3. Please see the LICENSE file for 
  more details.
 
 ## CONTRIBUTING
@@ -114,25 +126,17 @@
  We welcome contributions from the community. By contributing, you agree to the
  terms outlined in the CONTRIBUTING file.
 
-## CREATING A FORK
-
- If you create an entirely new project based on this work, it must be licensed 
- under the AGPL v3, assign all right, title, and interest, including all 
- copyrights, in and to your fork to Rick Hadsall and Elwynor Technologies, and 
- you must include the additional terms from the LICENSE file in your project's 
- LICENSE file.
-
 ## COMPILATION
 
  This is a Worldgroup 3.2 / Major BBS v10 module. It's compiled using Borland
  C/C++ 5.0 for Worldgroup 3.2. If you have a working Worldgroup 3.2 development
- kit, a simple "make -f ELWALC2" should do it! For Major BBS v10, import this
- project folder in the isv/ subtree of Visual Studio 2022, right click the
+ kit, a simple "make -f MSTALC2" should do it! For Major BBS v10, import this
+ project folder in the isv/ subtree of Visual Studio 2026, right click the
  project name and choose build! When ready to build for "release", ensure you
  are building for release.
 
 ## PACKING UP
 
  The DIST folder includes all of the items that should be packaged up in a 
- ELWALC2.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
+ MSTALC2-V10.ZIP or MSTALC2-WG32.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
  folder, it "installs" the module.

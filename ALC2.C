@@ -8,8 +8,9 @@
  *   Worldgroup 3.2 Port, including bug fixes - R. Hadsall 1/17/2006 and     *
  *                                                         4/2/2021 (v3.1)   *
  *   Major BBS V10 Port                       - R. Hadsall 8/3/2024          *
+ *   Rename to "MST" ISV tag                  - R. Hadsall 12/14/2026        *
  *                                                                           *
- * Copyright (C) 2005-2024 Rick Hadsall.  All Rights Reserved.               *
+ * Copyright (C) 2005-2026 Rick Hadsall.  All Rights Reserved.               *
  *                                                                           *
  * This program is free software: you can redistribute it and/or modify      * 
  * it under the terms of the GNU Affero General Public License as published  *
@@ -23,28 +24,6 @@
  *                                                                           *
  * You should have received a copy of the GNU Affero General Public License  *
  * along with this program. If not, see <https://www.gnu.org/licenses/>.     *
- *                                                                           *
- * Additional Terms for Contributors:                                        *
- * 1. By contributing to this project, you agree to assign all right, title, *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies.                              *
- * 2. You grant Rick Hadsall and Elwynor Technologies a non-exclusive,       *
- *    royalty-free, worldwide license to use, reproduce, prepare derivative  *
- *    works of, publicly display, publicly perform, sublicense, and          *
- *    distribute your contributions                                          *
- * 3. You represent that you have the legal right to make your contributions *
- *    and that the contributions do not infringe any third-party rights.     *
- * 4. Rick Hadsall and Elwynor Technologies are not obligated to incorporate *
- *    any contributions into the project.                                    *
- * 5. This project is licensed under the AGPL v3, and any derivative works   *
- *    must also be licensed under the AGPL v3.                               *
- * 6. If you create an entirely new project (a fork) based on this work, it  *
- *    must also be licensed under the AGPL v3, you assign all right, title,  *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies, and you must include these   *
- *    additional terms in your project's LICENSE file(s).                    *
- *                                                                           *
- * By contributing to this project, you agree to these terms.                *
  *                                                                           *
  *****************************************************************************/
  
@@ -61,7 +40,7 @@ static VOID stoobs(VOID);
 static VOID retobs(VOID);
 
 INT alcstt;                 /* Alchemy II state number                   */
-struct module elwalc2={      /* module interface block                    */
+struct module mstalc2={      /* module interface block                    */
      "",                      /*    name used to refer to this module      */
      al2lin,                  /*    user log-on suplement                  */
      alch2,                   /*    input routine if selected              */
@@ -108,20 +87,20 @@ CHAR *trucols[NTRUCS]={
 CHAR *alcatr;                 /* attribute for displayed ALC II text       */
 
 VOID EXPORT
-init__elwalc2(VOID)             /* init of alchemy II                        */
+init__mstalc2(VOID)             /* init of alchemy II                        */
 {
      SHORT n;
 
-     stzcpy(elwalc2.descrp,gmdnam("ELWALC2.MDF"),MNMSIZ);
-     alcstt=register_module(&elwalc2);
+     stzcpy(mstalc2.descrp,gmdnam("MSTALC2.MDF"),MNMSIZ);
+     alcstt=register_module(&mstalc2);
      initializeCommands();
-     admb=opnmsg("elwalc2d.mcv");
-     almb=opnmsg("elwalc2l.mcv");
-     acmb=opnmsg("elwalc2c.mcv");
+     admb=opnmsg("mstalc2d.mcv");
+     almb=opnmsg("mstalc2l.mcv");
+     acmb=opnmsg("mstalc2c.mcv");
      alcatr=stgopt(ALCATR);
-     amb=opnmsg("elwalc2m.mcv");
+     amb=opnmsg("mstalc2m.mcv");
 
-     a2bb=dfaOpen("elwalc2u.dat",sizeof(struct aplayr),NULL);
+     a2bb=dfaOpen("mstalc2u.dat",sizeof(struct aplayr),NULL);
      alcarr=(struct aplayr *)alczer(nterms*sizeof(struct aplayr)); // used to be alczer(n=(nterms*sizeof(struct aplayr))); but value of n was never used and it caused a memcata()!
      for (n=0 ; n < nterms ; n++) {
           alcarr[n].curloc=-1;
@@ -132,7 +111,7 @@ init__elwalc2(VOID)             /* init of alchemy II                        */
      iactrl();
      mainat();     
 
-     shocst(spr("ELW Alchemy II v%s",VERSION),"(C) Copyright 2025 Elwynor Technologies - www.elwynor.com");
+     shocst(spr("Alchemy II v%s",VERSION),"(C) Copyright 2026 Elwynor Technologies - www.elwynor.com");
 }
 
 static GBOOL

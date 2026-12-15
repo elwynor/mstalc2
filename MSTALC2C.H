@@ -1,4 +1,4 @@
-/*  Message-number definitions derived from "ELWALC2C.MSG"  */
+/*  Message-number definitions derived from "MSTALC2C.MSG"  */
 
 #define ALCATR      1
 #define YOUWIN      3

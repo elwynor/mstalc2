@@ -1,5 +1,5 @@
 
-LEVEL3 {Elwynor Technologies: Alchemy II: The Hangover}
+LEVEL3 {Moonshae Telecomm: Alchemy II: The Hangover}
 
  You may want to limit access to certain commands
  within Alchemy II for paying users.  If this is
@@ -12,7 +12,7 @@ LEVEL3 {Elwynor Technologies: Alchemy II: The Hangover}
 AL2KEY {NORMAL} S 15 Key required to play Alchemy II
 
 
-LEVEL98 {Elwynor Technologies: Alchemy II: The Hangover}
+LEVEL98 {Moonshae Telecomm: Alchemy II: The Hangover}
 
 CREDITS {[37m
 

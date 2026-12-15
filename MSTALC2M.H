@@ -1,4 +1,4 @@
-/*  Message-number definitions derived from "ELWALC2M.MSG"  */
+/*  Message-number definitions derived from "MSTALC2M.MSG"  */
 
 #define AL2KEY      1
 #define CREDITS     3

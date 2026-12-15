@@ -1,4 +1,4 @@
-/*  Message-number definitions derived from "ELWALC2D.MSG"  */
+/*  Message-number definitions derived from "MSTALC2D.MSG"  */
 
 #define FOULID      1
 #define GETALS      2

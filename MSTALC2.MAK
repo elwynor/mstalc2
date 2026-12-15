@@ -1,5 +1,5 @@
 ###############################################################################
-#####               This makefile generates ELWALC2.DLL                   #####
+#####               This makefile generates MSTALC2.DLL                   #####
 ###############################################################################
 !include $(WGDEV)\src\gcrules.mak
 
@@ -11,8 +11,8 @@ DLLLIB =            \
      galgsbl.lib
 
 VIRFILES =          \
-     GCVIRDAT\ELWALC2.VIR  \
-     GCVIRDAT\ELWALC2U.VIR 
+     GCVIRDAT\MSTALC2.VIR  \
+     GCVIRDAT\MSTALC2U.VIR 
 
 PARSEOPTS = $(PARSEOPTS) -DIS30
 
@@ -31,7 +31,7 @@ OBJFILES =          \
      alc2utl.obj    \
      gamutils.obj   
 
-elwalc2.dll:        \
+mstalc2.dll:        \
      $(GCBUILD)     \
      $(OBJFILES)    \
      $(DLLLIB)      \
