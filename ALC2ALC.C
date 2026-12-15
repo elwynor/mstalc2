@@ -48,6 +48,15 @@ static CHAR lbuf[80],*hbuf;
 static FILE *lfp; //,*hfp;
 
 static SHORT nlines;
+/* WG2 DOS has no C runtime free() in the DLL: allocate with farmalloc()/farfree() there. */
+#ifdef GCDOS
+#define A2ALLOC(n) farmalloc(n)
+#define A2FREE(p) farfree(p)
+#else
+#define A2ALLOC(n) alcmem(n)
+#define A2FREE(p) free(p)
+#endif
+
 struct a2symtab {
      CHAR symnam[MSGLEN];
 } *a2symtab;
@@ -136,7 +145,7 @@ a2dloc(VOID)
           alocs[locno].west=(SHORT)west;
           getaln();
      }
-     free(a2symtab);
+     A2FREE(a2symtab);
      fclose(lfp);
      (VOID)retval;
 }
@@ -213,7 +222,7 @@ a2dobj(VOID)
 
           getaln();
      }
-     free(a2symtab);
+     A2FREE(a2symtab);
      fclose(lfp); 
 }
 
@@ -229,7 +238,7 @@ masymt(CHAR *hdrfil)
      for (nlines=0 ; getaln() != NULL ; nlines++) {
      }
      nlines-=2;
-     a2symtab=(struct a2symtab *)alcmem(siz=nlines*sizeof(struct a2symtab));
+     a2symtab=(struct a2symtab *)A2ALLOC(siz=nlines*sizeof(struct a2symtab));
      setmem(a2symtab,siz,0);
      rewind(lfp);
      getaln();
